@@ -1,0 +1,21 @@
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app h1 {
+  margin: 0 0 1.5rem;
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.app .chat-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+}

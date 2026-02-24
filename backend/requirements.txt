@@ -1,0 +1,15 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# Validation & settings
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# AI (optional - uncomment when using)
+# openai==1.55.3
+# anthropic==0.39.0
+
+# Utilities
+python-dotenv==1.0.1
+httpx==0.28.1
